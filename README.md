@@ -1,6 +1,6 @@
 # MindSampler
 
-MindSampler is a local Mac prototype for creative biofeedback, breath marking, Solfeggio tone generation, and future Muse S Athena integration.
+MindSampler is a local Mac prototype for creative biofeedback, breath marking, Solfeggio tone generation, simulated brainwave visualization, and future Muse S Athena integration.
 
 ## Current prototype
 
@@ -13,11 +13,11 @@ The app currently includes:
 - Breath and mind-state markers using hotkeys:
   - F = bottom breath
   - J = top breath
-  - C = breath catch
+  - C = breath catch / pressure shift
   - M = mind jump
   - Y = yawn
 - Solfeggio frequency buttons:
-  - 174, 285, 396, 417, 432, 528, 639, 741, 852, 963 Hz
+  - 174, 285, 396, 417, 432, 528, 639, 741, 852, and 963 Hz
 - Multiple tones can play at once
 - Session save/delete flow
 - JSON export for reviewing sessions
@@ -33,9 +33,7 @@ This is for personal exploration, creative biofeedback, and music/sound design. 
 - `App.jsx` — React frontend prototype
 - `server.py` — local Python WebSocket bridge for brainwave data
 
-## Future SDK integration
-
-The planned architecture is:
+## Planned architecture
 
 Muse S Athena  
 → Muse SDK / local Python bridge  

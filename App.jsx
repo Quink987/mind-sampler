@@ -29,15 +29,15 @@ const BRAINWAVE_SOCKET_URL = "ws://127.0.0.1:8000/ws/brainwaves";
 const INDICATORS = [
   { id: "bottom-breath", label: "Bottom Breath", detail: "empty / low point", hotkey: "F" },
   { id: "top-breath", label: "Top Breath", detail: "full / high point", hotkey: "J" },
-  { id: "gasp", label: "Go For It / Gasp", detail: "urge / push / grab breath", hotkey: "G" },
-  { id: "mind-jump", label: "Mind Jump", detail: "sudden thought / dopamine pull / shift", hotkey: "M" },
+  { id: "breath-catch", label: "Breath Catch", detail: "catch / pressure / tight shift", hotkey: "C" },
+  { id: "mind-jump", label: "Mind Jump", detail: "sudden thought / attention shift", hotkey: "M" },
   { id: "yawn", label: "Yawn", detail: "yawn cycle / reset / release", hotkey: "Y" },
 ];
 
 const MARKER_ICONS = {
   "bottom-breath": "F",
   "top-breath": "J",
-  gasp: "G",
+  "breath-catch": "C",
   "mind-jump": "M",
   yawn: "Y",
   "session-start": "●",
@@ -494,8 +494,7 @@ export default function App() {
 
       if (key === "f") addEvent("bottom-breath", "Bottom Breath", "indicator", "empty / low point");
       if (key === "j") addEvent("top-breath", "Top Breath", "indicator", "full / high point");
-      if (key === "g") addEvent("gasp", "Go For It / Gasp", "indicator", "urge / push / grab breath");
-      if (key === "m") addEvent("mind-jump", "Mind Jump", "indicator", "sudden thought / dopamine pull / shift");
+      if (key === "c") addEvent("breath-catch", "Breath Catch", "indicator", "catch / pressure / tight shift");      if (key === "m") addEvent("mind-jump", "Mind Jump", "indicator", "sudden thought / dopamine pull / shift");
       if (key === "y") addEvent("yawn", "Yawn", "indicator", "yawn cycle / reset / release");
     }
 
